@@ -10,8 +10,8 @@ import {
   Typography,
   Divider,
 } from "@mui/material";
-import CloseIcon from "@mui/icons-material/Close";
-import MenuIcon from "@mui/icons-material/Menu";
+import { Close as CloseIcon } from "@mui/icons-material";
+import { Menu as MenuIcon } from "@mui/icons-material";
 import { useLocation } from "react-router-dom"; // Import useLocation for path detection
 import IOT_mobile_logo from "../../../assets/svgs/IOT_mobile_logo";
 import LinkedInSvg from "../../../assets/svgs/linkedIn";

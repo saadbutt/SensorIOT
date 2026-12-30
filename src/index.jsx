@@ -1,7 +1,7 @@
 import { GoogleOAuthProvider, useGoogleLogin } from "@react-oauth/google";
 import { BrowserRouter } from "react-router-dom";
 import React from "react";
-import ReactDOM from "react-dom";
+import ReactDOM from "react-dom/client";
 import App from "./App";
 
 // const LoginButton = () => {
@@ -14,7 +14,7 @@ import App from "./App";
 //   return <button onClick={() => login()}>Login with Google</button>;
 // };
 
-ReactDOM.render(
+ReactDOM.createRoot(document.getElementById("root")).render(
   // <GoogleOAuthProvider clientId="395572186408-0tjalcje6tuusgfa313i4ckfsoijs5pp.apps.googleusercontent.com">
   <React.StrictMode>
     <BrowserRouter>
@@ -23,5 +23,4 @@ ReactDOM.render(
     </BrowserRouter>
   </React.StrictMode>,
   // </GoogleOAuthProvider>
-  document.getElementById("root")
 );
