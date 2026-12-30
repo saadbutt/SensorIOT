@@ -2,7 +2,7 @@ import React, { useEffect } from "react";
 import { DotIcon } from "../../assets/svgs/dot_icon";
 import TickGreenIcon from "../../assets/svgs/tick_green_icon";
 import TickBlackIconMemberShip from "../../assets/svgs/tick_black_icon_membership";
-import Swiper from "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.mjs";
+import Swiper from "swiper/bundle";
 
 import { Box } from "@mui/material";
 import "./MembershipPlan.css";

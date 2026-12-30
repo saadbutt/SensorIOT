@@ -1,5 +1,5 @@
 import React, { useEffect } from "react";
-import Swiper from "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.mjs";
+import Swiper from "swiper/bundle";
 
 import amazone from "../../assets/client_logos/amazone.png";
 import frame from "../../assets/client_logos/frame.png";
